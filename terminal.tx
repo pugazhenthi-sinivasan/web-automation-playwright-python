@@ -1,0 +1,18 @@
+cd ..  =  pytest -v tests/test_dashboard.py
+
+cd tests =   pytest -v test_dashboard.py
+
+
+pytest --tracing=on tests/api/test_loging.py
+
+
+playwright type code = python -m playwright codegen https://chatgpt.com/   
+
+
+tests/test_aether1.py::TestAlerts::test_ok_cancel_alert PASSED  
+
+
+@pytest.mark.skip = run code --->pytest -m skip
+
+
+parameitar

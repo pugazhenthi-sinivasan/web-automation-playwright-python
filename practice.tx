@@ -1,0 +1,40 @@
+Free Practice Websites for Automation Testing
+
+1.OrangeHRM Demo = https://opensource-demo.orangehrmlive.com/?utm_source=chatgpt.com
+HR Management System.
+Features: Login, employee management, leave apply, search.
+Use case: Login testing, CRUD operations, UI checks.
+
+2.SauceDemo = https://www.saucedemo.com/?utm_source=chatgpt.com
+E-commerce demo site.
+Features: Login, product catalog, add to cart, checkout.
+Perfect for Selenium/Playwright practice.
+
+3.Parabank = https://parabank.parasoft.com/parabank/index.htm?utm_source=chatgpt.com
+Online banking demo app.
+Features: Login, transfer funds, bill pay.
+Good for end-to-end workflow automation.
+
+4.DemoQA = https://demoqa.com/?utm_source=chatgpt.com
+Site specially made for automation testing practice.
+Features: Forms, buttons, alerts, frames, drag & drop.
+Covers almost all Selenium/Playwright test cases.
+
+5.Practice Test Automation = https://practicetestautomation.com/practice-test-login/?utm_source=chatgpt.com
+Simple login practice page.
+Good for writing basic login test cases with different inputs.
+
+6.Automation Practice E-commerce =http://automationpractice.pl/index.php?utm_source=chatgpt.com
+Shopping site (like Flipkart/Amazon small version).
+Features: Login, product search, add to cart, checkout.
+
+7.Book Store Application = https://demoqa.com/books?utm_source=chatgpt.com
+Book listing and login system.
+Good for API + UI automation.
+
+👉 Order-ah practice panna:
+Basic UI → DemoQA (buttons, forms).
+Login & Authentication → PracticeTestAutomation, OrangeHRM.
+E-commerce workflow → SauceDemo, AutomationPractice.
+Banking workflow → Parabank.
+API + UI combo → Book Store App.
